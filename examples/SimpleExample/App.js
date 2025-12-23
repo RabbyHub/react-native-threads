@@ -5,7 +5,7 @@ import {
   Text,
   View
 } from 'react-native';
-import { Thread } from 'react-native-threads';
+import { Thread } from '@rabby-wallet/react-native-threads';
 import './config';
 
 export default class App extends Component {

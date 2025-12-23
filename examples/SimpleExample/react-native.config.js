@@ -1,6 +1,6 @@
 module.exports = {
   dependencies: [
-    'react-native-threads',
+    '@rabby-wallet/react-native-threads',
   ].reduce((dependencies, name) => {
     dependencies[name] = {
       platforms: {
